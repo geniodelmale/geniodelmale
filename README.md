@@ -7,6 +7,8 @@ Multiple "Best Speaker" awards proved that technology is most impactful when peo
 
 If you need someone who can influence outcomes through both technology and relationships, let's talk.
 
+![Banner](images/banner.png)
+
 <!--
 **geniodelmale/geniodelmale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
