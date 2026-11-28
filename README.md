@@ -44,9 +44,9 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 - [ha-custcomp-orefree](https://github.com/geniodelmale/ha-custcomp-orefree) - A custom integration that exposes OreFree hours and status as Home Assistant sensors.
 - [ha-addon-orefree](https://github.com/geniodelmale/ha-addon-orefree) - A Home Assistant add-on that retrieves daily OreFree hours from the OreFree website.
 
-## 💬 Technical Sessions
+## 💬 Public Technical Sessions and Webinars
 
-### 2026
+### 2026 - 12 sessions
 
 #### November
 
