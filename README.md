@@ -46,4 +46,8 @@ If you need someone who can influence outcomes through both technology and relat
 
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>12/05/2026 - Webinar SoftwareOne Online - GitHub Copilot: What it is and all the latest news!](technicalsessions/2026/20260512.md)
 
+#### March
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>24/03/2026 - Webinar SoftwareOne Online - Copilot Chat: what is it and all the latest news!](technicalsessions/2026/20260324.md)
+
 
