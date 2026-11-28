@@ -1,4 +1,4 @@
-## 👀 About Me
+## 👀 I'm the Evil Genius a.k.a. *Genio Del Male* in Italian!
 
 Tech has been my passion since my first VIC-20 over 40 years ago. Today, **I help businesses create value** through the combination of technology and human connections.
 
@@ -6,6 +6,10 @@ As a **Principal Consultant**, I help organizations turn technology into busines
 Multiple "**Best Speaker**" awards proved that technology is most impactful when people understand and embrace it.
 
 If you need someone who can influence outcomes through both technology and relationships, let's talk.
+
+In **2026** alone I did *GitHub Copilot, GitHub Enterprise and GitHub Advanced Security* workshops and sessions with **more than 500 people**.
+I trained **more than 1000 people** on *Microsoft Copilot, Copilot Chat, Cowork, Copilot in Microsoft 365 Apps, Agent Builder* and **more than 100 people** on *Copilot Studio*.
+
 ﻿<div align="center">
     <a href="images/banner.png" target="_blank" title="Click to open">
         <img height="350" src="images/banner.png"/>
@@ -16,7 +20,7 @@ If you need someone who can influence outcomes through both technology and relat
 
 <div align="center" markdown="1">
 
-<!-- <a href="mailto:massimo.bonanni@tiscali.it"><img width="50" src="images/mail.svg"></a>&emsp;--><a href="https://www.linkedin.com/in/geniodelmale/"><img width="50" src="images/linkedin.svg" title="Lorenzo's LinkedIn Profile"></a>&emsp;<a href="https://sessionize.com/geniodelmale/"><img width="50" src="images/sessionize.png" title="Lorenzo's Sessionize Profile"></a>&emsp;<img width="50" src="images/copilot badge.png" alt="Microsoft Pro Badge: GitHub Copilot - Proficient" title="Microsoft Pro Badge: GitHub Copilot - Proficient"/>
+<!-- <a href="mailto:massimo.bonanni@tiscali.it"><img width="50" src="images/mail.svg"></a>&emsp;--><a href="https://www.linkedin.com/in/geniodelmale/"><img width="70" src="images/linkedin.svg" title="Lorenzo's LinkedIn Profile"></a>&emsp;<a href="https://sessionize.com/geniodelmale/"><img width="70" src="images/sessionize.png" title="Lorenzo's Sessionize Profile"></a>&emsp;<img width="70" src="images/copilot badge.png" alt="Microsoft Pro Badge: GitHub Copilot - Proficient" title="Microsoft Pro Badge: GitHub Copilot - Proficient"/>&emsp;<a href="https://learn.microsoft.com/en-us/users/lorenzobarbierigdm/transcript/v03zwb1we9yr1mn"><img width="70" src="images/certifications.png" title="Lorenzo's Certifications Transcript"></a>
 
 <!--
 [<img width="50" src="images/video.svg">](VideoRecap.md)&emsp;[<img width="50" src="images/slides.svg">](SlidesRecap.md)&emsp;[<img width="50" src="images/certifications.png">](Certifications.md)
