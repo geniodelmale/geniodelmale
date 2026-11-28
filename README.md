@@ -6,24 +6,22 @@ As a Principal Consultant, I help organizations turn technology into business va
 Multiple "Best Speaker" awards proved that technology is most impactful when people understand and embrace it.
 
 If you need someone who can influence outcomes through both technology and relationships, let's talk.
-
 ﻿<div align="center">
     <a href="images/banner.png" target="_blank" title="Click to open">
         <img height="350" src="images/banner.png"/>
     </a>
 </div>
 
+## 🔗 Links
+
+<div align="center" markdown="1">
+
+<!-- [<img width="50" src="images/mail.svg">](mailto:massimo.bonanni@tiscali.it)&emsp;-->[<img width="50" src="images/linkedin.svg">](https://www.linkedin.com/in/geniodelmale/)&emsp;[<img width="50" src="images/sessionize.png">](https://sessionize.com/geniodelmale/)
+
 <!--
-**geniodelmale/geniodelmale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
+[<img width="50" src="images/video.svg">](VideoRecap.md)&emsp;[<img width="50" src="images/slides.svg">](SlidesRecap.md)&emsp;[<img width="50" src="images/certifications.png">](Certifications.md)
 -->
+
+</div>
+
+
