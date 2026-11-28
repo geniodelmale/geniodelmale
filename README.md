@@ -1,4 +1,11 @@
-## Hi there 👋
+## 👀 About Me
+
+Tech has been my passion since my first VIC-20 over 40 years ago. Today, I help businesses create value through the combination of technology and human connections.
+
+As a Principal Consultant, I help organizations turn technology into business value through strategy, innovation, and human connections. Previously, as a Cloud Architect, Evangelist, and international speaker, I connected technology, people, and business outcomes at scale.
+Multiple "Best Speaker" awards proved that technology is most impactful when people understand and embrace it.
+
+If you need someone who can influence outcomes through both technology and relationships, let's talk.
 
 <!--
 **geniodelmale/geniodelmale** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
