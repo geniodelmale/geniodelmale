@@ -54,6 +54,8 @@ If you need someone who can influence outcomes through both technology and relat
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>06/02/2026 - Webinar SoftwareOne Online - Copilot Agents in Microsoft 365: create them, use them, integrate them](technicalsessions/2026/20260206.md)
 
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>05/02/2026 - Webinar Microsoft Online - GitHub Enterprise: Enterprise, Organizations and Teams](technicalsessions/2026/20260205.md)
+
 #### January
 
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>15/01/2026 - Webinar Microsoft Online - GitHub Copilot and GitHub Enterprise: love at first agent!](technicalsessions/2026/20260115.md)
