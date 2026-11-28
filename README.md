@@ -24,4 +24,12 @@ If you need someone who can influence outcomes through both technology and relat
 
 </div>
 
+## 💬 Technical Sessions
+
+### 2026
+
+#### November
+
+[<img width="25" src="images/technicalsessions.svg" style="vertical-align:middle"/>25/11/2026 - WPC 2026 Milano - GitHub Copilot:: Surviving the Credit AIpocalypse... and Some News Along the Way!](technicalsessions/2026/20261125.md)
+
 
