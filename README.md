@@ -8,7 +8,6 @@ Multiple "**Best Speaker**" awards proved that technology is most impactful when
 If you need someone who can influence outcomes through both technology and relationships, let's talk.
 
 In **2026** alone I delivered *GitHub Copilot, GitHub Enterprise and GitHub Advanced Security* workshops and sessions with **more than 1,000 people**.
-
 I trained **more than 2,000 people** on *Microsoft Copilot, Copilot Chat, Cowork, Copilot in Microsoft 365 Apps, Agent Builder* and **more than 200 people** on *Copilot Studio*.
 
 ﻿<div align="center">
