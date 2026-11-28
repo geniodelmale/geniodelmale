@@ -2,13 +2,16 @@
 
 Tech has been my passion since my first VIC-20 over 40 years ago. Today, **I help businesses create value** through the combination of technology and human connections.
 
-As a **Principal Consultant**, I help organizations turn technology into business value through strategy, innovation, and human connections. Previously, as a Cloud Architect, Evangelist, and international speaker, I connected technology, people, and business outcomes at scale.
-Multiple "**Best Speaker**" awards proved that technology is most impactful when people understand and embrace it.
+As a **Principal Consultant at SoftwareOne**, I help organizations turn technology into business value through strategy, innovation, and human connections.<br/>
+Previously, as a **Microsoft Cloud Solutions Architect and Technical Evangelist**, I connected technology, people, and business outcomes at scale.
+
+Multiple "**Best Speaker**" awards from Italian and international conferences proved that technology is most impactful when people understand and embrace it.
 
 If you need someone who can influence outcomes through both technology and relationships, let's talk.
 
-In **2026** alone I delivered *GitHub Copilot, GitHub Enterprise and GitHub Advanced Security* workshops and sessions with **more than 1,000 people**.<br/>
-I trained **more than 2,000 people** on *Microsoft Copilot, Copilot Chat, Cowork, Copilot in Microsoft 365 Apps, Agent Builder* and **more than 200 people** on *Copilot Studio*.
+In **2026** alone I delivered *GitHub Copilot, GitHub Enterprise and GitHub Advanced Security* workshops and sessions to **more than 1,000 people**.<br/>
+I trained **more than 2,000 people** on *Microsoft Copilot, Copilot Chat, Cowork, Copilot in Microsoft 365 Apps, Agent Builder* and **more than 200 people** on *Copilot Studio*.<br/>
+I helped create **hundreds of Agents**, and drove the **implementation of Agentic Development Lifecycle** for multiple customers.
 
 ﻿<div align="center">
     <a href="images/banner.png" target="_blank" title="Click to open">
