@@ -50,4 +50,8 @@ If you need someone who can influence outcomes through both technology and relat
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>24/03/2026 - Webinar SoftwareOne Online - Copilot Chat: what is it and all the latest news!](technicalsessions/2026/20260324.md)
 
+#### February
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>06/02/2026 - Webinar SoftwareOne Online - Copilot Agents in Microsoft 365: create them, use them, integrate them](technicalsessions/2026/20260206.md)
+
 
