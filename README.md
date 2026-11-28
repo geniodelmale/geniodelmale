@@ -34,4 +34,6 @@ If you need someone who can influence outcomes through both technology and relat
 
 [<img width="25" src="images/copilot.png" style="vertical-align:middle"/>24/11/2026 - WPC 2026 Milano - Microsoft Copilot Lab](technicalsessions/2026/20261124.md)
 
+[<img width="25" src="images/copilot.png" style="vertical-align:middle"/>04/11/2026 - Webinar SoftwareOne Online - The New Microsoft Copilot Ecosystem: How Are AI Agents, Automation, and Copilot Studio Evolving?](technicalsessions/2026/20261104.md)
+
 
