@@ -16,7 +16,7 @@ If you need someone who can influence outcomes through both technology and relat
 
 <div align="center" markdown="1">
 
-<!-- [<img width="50" src="images/mail.svg">](mailto:massimo.bonanni@tiscali.it)&emsp;-->[<img width="50" src="images/linkedin.svg">](https://www.linkedin.com/in/geniodelmale/)&emsp;[<img width="50" src="images/sessionize.png">](https://sessionize.com/geniodelmale/)
+<!-- <a href="mailto:massimo.bonanni@tiscali.it"><img width="50" src="images/mail.svg"></a>&emsp;--><a href="https://www.linkedin.com/in/geniodelmale/"><img width="50" src="images/linkedin.svg"></a>&emsp;<a href="https://sessionize.com/geniodelmale/"><img width="50" src="images/sessionize.png"></a>
 
 <!--
 [<img width="50" src="images/video.svg">](VideoRecap.md)&emsp;[<img width="50" src="images/slides.svg">](SlidesRecap.md)&emsp;[<img width="50" src="images/certifications.png">](Certifications.md)
