@@ -1,4 +1,4 @@
-## 👀 I'm the Evil Genius a.k.a. *Genio Del Male* in Italian!
+## 👀 I'm the Evil Genius, aka. *Genio Del Male* in Italian!
 
 Tech has been my passion since my first VIC-20 over 40 years ago. Today, **I help businesses create value** through the combination of technology and human connections.
 
@@ -7,8 +7,8 @@ Multiple "**Best Speaker**" awards proved that technology is most impactful when
 
 If you need someone who can influence outcomes through both technology and relationships, let's talk.
 
-In **2026** alone I did *GitHub Copilot, GitHub Enterprise and GitHub Advanced Security* workshops and sessions with **more than 500 people**.
-I trained **more than 1000 people** on *Microsoft Copilot, Copilot Chat, Cowork, Copilot in Microsoft 365 Apps, Agent Builder* and **more than 100 people** on *Copilot Studio*.
+In **2026** alone I delivered *GitHub Copilot, GitHub Enterprise and GitHub Advanced Security* workshops and sessions with **more than 1,000 people**.
+I trained **more than 2,000 people** on *Microsoft Copilot, Copilot Chat, Cowork, Copilot in Microsoft 365 Apps, Agent Builder* and **more than 200 people** on *Copilot Studio*.
 
 ﻿<div align="center">
     <a href="images/banner.png" target="_blank" title="Click to open">
