@@ -32,4 +32,6 @@ If you need someone who can influence outcomes through both technology and relat
 
 [<img width="25" src="images/technicalsessions.svg" style="vertical-align:middle"/>25/11/2026 - WPC 2026 Milano - GitHub Copilot: Surviving the Credit AIpocalypse... and Some News Along the Way!](technicalsessions/2026/20261125.md)
 
+[<img width="25" src="images/technicalsessions.svg" style="vertical-align:middle"/>24/11/2026 - WPC 2026 Milano - Microsoft Copilot Lab](technicalsessions/2026/20261124.md)
+
 
