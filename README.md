@@ -1,4 +1,4 @@
-## 👀 I'm the Evil Genius, aka. *Genio Del Male* in Italian!
+## 👀 I'm the Evil Genius, aka *Genio Del Male* in Italian!
 
 Tech has been my passion since my first VIC-20 over 40 years ago. Today, **I help businesses create value** through the combination of technology and human connections.
 

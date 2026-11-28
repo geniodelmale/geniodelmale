@@ -88,7 +88,7 @@ Language <img width="25" src="../../images/{flag}.svg" style="vertical-align:mid
 ```html
 <p>
 <img width="25" src="../../images/eventwebsite.svg" style="vertical-align:middle"> 
-<a href="{EVENT_URL}">Event web site</a>
+<a href="{EVENT_URL}">Event website</a>
 </p>
 
 ```
@@ -117,7 +117,7 @@ Where `{GITHUB_REPO_NAME}` is the `owner/repo` portion extracted from the GitHub
 ```html
 <p>
 <img width="25" src="../../images/video.svg" style="vertical-align:middle"> 
-<a href="{VIDEO_URL}" target="_blank">On-line video</a>
+<a href="{VIDEO_URL}" target="_blank">Online Video</a>
 </p>
 
 ```
