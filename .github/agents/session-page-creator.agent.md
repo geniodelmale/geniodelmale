@@ -108,7 +108,7 @@ Where `{GITHUB_REPO_NAME}` is the `owner/repo` portion extracted from the GitHub
 ```html
 <p>
 <img width="25" src="../../images/slides.svg" style="vertical-align:middle"> 
-<a href="../../slides/{SLIDES_FILENAME}">Slides</a>
+<a href="../../slides/{YEAR}/{SLIDES_FILENAME}">Slides</a>
 </p>
 
 ```

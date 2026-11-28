@@ -28,6 +28,19 @@ I trained **more than 2,000 people** on *Microsoft Copilot, Copilot Chat, Cowork
 
 </div>
 
+## ![GitHub](/images/github.svg) Awesome GitHub Copilot Contributions
+
+I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub Copilot:
+
+- 🎮 <a href="https://awesome-copilot.github.com/plugin/keyboard-2048/">Play 2048 in a Copilot canvas with keyboard and touch controls, undo, and session saves.</a>
+- 📅 <a href="https://awesome-copilot.github.com/extension/demotivational-calendar/">A date-aware demotivational calendar canvas with an original daily letdown for every month and day.</a>
+
+## <img width="30" src="images/home-assistant-logo-inline-on-light.svg" alt="Home Assistant"> Home Assistant Contributions
+
+- [HA-Blueprints](https://github.com/geniodelmale/HA-Blueprints) - Home Assistant blueprints for climate control and message deduplication.
+- [ha-custcomp-orefree](https://github.com/geniodelmale/ha-custcomp-orefree) - A custom integration that exposes OreFree hours and status as Home Assistant sensors.
+- [ha-addon-orefree](https://github.com/geniodelmale/ha-addon-orefree) - A Home Assistant add-on that retrieves daily OreFree hours from the OreFree website.
+
 ## 💬 Technical Sessions
 
 ### 2026
