@@ -16,7 +16,7 @@ If you need someone who can influence outcomes through both technology and relat
 
 <div align="center" markdown="1">
 
-<!-- <a href="mailto:massimo.bonanni@tiscali.it"><img width="50" src="images/mail.svg"></a>&emsp;--><a href="https://www.linkedin.com/in/geniodelmale/"><img width="50" src="images/linkedin.svg"></a>&emsp;<a href="https://sessionize.com/geniodelmale/"><img width="50" src="images/sessionize.png"></a>
+<!-- <a href="mailto:massimo.bonanni@tiscali.it"><img width="50" src="images/mail.svg"></a>&emsp;--><a href="https://www.linkedin.com/in/geniodelmale/"><img width="50" src="images/linkedin.svg" title="Lorenzo's LinkedIn Profile"></a>&emsp;<a href="https://sessionize.com/geniodelmale/"><img width="50" src="images/sessionize.png" title="Lorenzo's Sessionize Profile"></a>&emsp;<img width="50" src="images/copilot badge.png" alt="Microsoft Pro Badge: GitHub Copilot - Proficient" title="Microsoft Pro Badge: GitHub Copilot - Proficient"/>
 
 <!--
 [<img width="50" src="images/video.svg">](VideoRecap.md)&emsp;[<img width="50" src="images/slides.svg">](SlidesRecap.md)&emsp;[<img width="50" src="images/certifications.png">](Certifications.md)
@@ -50,7 +50,11 @@ If you need someone who can influence outcomes through both technology and relat
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>24/03/2026 - Webinar SoftwareOne Online - Copilot Chat: what is it and all the latest news!](technicalsessions/2026/20260324.md)
 
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>19/03/2026 - Webinar Microsoft Online - GitHub Advanced Security, protect your code and more!](technicalsessions/2026/20260319.md)
+
 #### February
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>26/02/2026 - Webinar Microsoft Online - GitHub Enterprise: Repos, Issues and Actions](technicalsessions/2026/20260226.md)
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>06/02/2026 - Webinar SoftwareOne Online - Copilot Agents in Microsoft 365: create them, use them, integrate them](technicalsessions/2026/20260206.md)
 
