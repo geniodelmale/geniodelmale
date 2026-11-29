@@ -120,4 +120,17 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 [<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>09/01/2026 - Bonanni a Tutti Torino - L'erba voglio non cresce nel portfolio](technicalsessions/2026/20260109.md)
 
+### 2025 - 3 sessions
+
+#### December
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>01/12/2025 - Webinar Online - Prepare and Deliver an Outstanding Pitch!](technicalsessions/2025/20251201.md)
+
+#### November
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>20/11/2025 - Cloud Day 2025 Milano - Microsoft Copilot in Azure: build, manage and monitor your Cloud Solutions!](technicalsessions/2025/20251120.md)
+
+#### October
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>11/10/2025 - Azure Day 2025 Torino - GitHub Copilot: not only vibe coding](technicalsessions/2025/20251011.md)
 
