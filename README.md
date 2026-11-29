@@ -10,7 +10,7 @@ Multiple "**Best Speaker**" awards from Italian and international conferences pr
 If you need someone who can influence outcomes through both technology and relationships, let's talk.
 
 In **2026** alone I delivered *GitHub Copilot, GitHub Enterprise and GitHub Advanced Security* workshops and sessions to **more than 1,000 people**.<br/>
-I trained **more than 2,000 people** on *Microsoft Copilot, Copilot Chat, Cowork, Copilot in Microsoft 365 Apps, Agent Builder* and **more than 200 people** on *Copilot Studio*.<br/>
+I trained **more than 2,500 people** on *Microsoft Copilot, Copilot Chat, Cowork, Copilot in Microsoft 365 Apps, Agent Builder* and **more than 400 people** on *Copilot Studio*.<br/>
 I helped create **hundreds of Agents**, and drove the **implementation of Agentic Development Lifecycle** for multiple customers.
 
 ﻿<div align="center">
@@ -46,7 +46,7 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 ## 💬 Public Technical Sessions and Webinars
 
-### 2026 - 18 sessions
+### 2026 - 20 sessions
 
 #### November
 
@@ -67,6 +67,8 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 #### May
 
 [<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>27/05/2026 - PyCon Italy Bologna - Public Speaking Workshop](technicalsessions/2026/20260527.md)
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>22/05/2026 - XE OneDay 2026 Mestre - Comunica finché non avrai più bisogno di presentazioni](technicalsessions/2026/20260522.md)
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>21/05/2026 - Webinar SoftwareOne Online - Copilot Cowork: your new collaborator in M365](technicalsessions/2026/20260521.md)
 
@@ -99,5 +101,7 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 #### January
 
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>15/01/2026 - Webinar Microsoft Online - GitHub Copilot and GitHub Enterprise: love at first agent!](technicalsessions/2026/20260115.md)
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>09/01/2026 - Bonanni a Tutti Torino - L'erba voglio non cresce nel portfolio](technicalsessions/2026/20260109.md)
 
 
