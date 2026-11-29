@@ -46,6 +46,8 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 ## 📅 Upcoming Sessions and Events
 
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>29/11/2026 - evento di prova a Milano](https://www.github.com/geniodelmale)
+
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>04/12/2026 - .NET Conference 2026 Milano - Migrare le applicazioni da .NET Framework a .NET 11 con GitHub Copilot](https://dotnetconference.it/e/sessione/5968/Migrare-le-applicazioni-da-NET-Framework-a-NET-11-con-GitHub-Copilot)
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>18/02/2027 - Microsoft Frontier Tour Milano - Accelerate Your Transformation](https://frontiertour.microsoft.com/flow/microsoft/milan27/citylanding/page/cityhome)
