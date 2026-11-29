@@ -44,6 +44,12 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 - [ha-custcomp-orefree](https://github.com/geniodelmale/ha-custcomp-orefree) - A custom integration that exposes OreFree hours and status as Home Assistant sensors.
 - [ha-addon-orefree](https://github.com/geniodelmale/ha-addon-orefree) - A Home Assistant add-on that retrieves daily OreFree hours from the OreFree website.
 
+## 📅 Upcoming Sessions and Events
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>04/12/2026 - .NET Conference 2026 Milano - Migrare le applicazioni da .NET Framework a .NET 11 con GitHub Copilot](https://dotnetconference.it/e/sessione/5968/Migrare-le-applicazioni-da-NET-Framework-a-NET-11-con-GitHub-Copilot)
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>18/02/2027 - Microsoft Frontier Tour Milano - Accelerate Your Transformation](https://frontiertour.microsoft.com/flow/microsoft/milan27/citylanding/page/cityhome)
+
 ## 💬 Public Technical Sessions, Webinars and Events
 
 ### 2026 - 20 sessions and 4 events
