@@ -1,11 +1,11 @@
 ## 👀 Hi, I'm the Evil Genius, aka *Genio Del Male* in Italian! 👋
 
-Tech has been my passion since my first VIC-20 over 40 years ago. Today, **I help businesses create value** through the combination of technology and human connections.
+Tech has been my passion since my first VIC-20 over 40 years ago. Today, **I help businesses create value** by combining technology and human connections.
 
 As a **Principal Consultant at SoftwareOne**, I help organizations turn technology into business value through strategy, innovation, and human connections.<br/>
 Previously, as a **Microsoft Cloud Solutions Architect and Technical Evangelist**, I connected technology, people, and business outcomes at scale.
 
-Multiple "**Best Speaker**" awards from Italian and international conferences proved that technology is most impactful when people understand and embrace it.
+Multiple "**Best Speaker**" awards from Italian and international conferences show that technology is most impactful when people understand and embrace it.
 
 If you need someone who can influence outcomes through both technology and relationships, let's talk.
 
@@ -44,9 +44,13 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 - [ha-custcomp-orefree](https://github.com/geniodelmale/ha-custcomp-orefree) - A custom integration that exposes OreFree hours and status as Home Assistant sensors.
 - [ha-addon-orefree](https://github.com/geniodelmale/ha-addon-orefree) - A Home Assistant add-on that retrieves daily OreFree hours from the OreFree website.
 
-## 💬 Public Technical Sessions and Webinars
+## 💬 Public Technical Sessions, Webinars and Events
 
-### 2026 - 20 sessions
+### 2026 - 20 sessions and 4 events
+
+#### December
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>04/12/2026 - .NET Conference 2026 Milano - Co-organizer](https://www.azuremeetupmilano.it/e/5832/dotNET-Conference-2026)
 
 #### November
 
@@ -59,6 +63,8 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 #### October
 
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>16/10/2026 - GitHub Copilot DevDays Milano - GitHub Copilot: No Longer Just a Chat... CLI, Apps, Agentic Workflows, and More...](technicalsessions/2026/20261016.md)
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>16/10/2026 - GitHub Copilot Dev Days Milano - Co-organizer](https://www.azuremeetupmilano.it/eventi/5827/GitHub-Copilot-Dev-Days-Milan-October-26)
 
 #### September
 
@@ -79,6 +85,10 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 #### April
 
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>27/04/2026 - GitHub Copilot DevDays Milano - GitHub Copilot: where, how, when, how much!](technicalsessions/2026/20260427.md)
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>27/04/2026 - GitHub Copilot Dev Days Milano - Co-organizer](https://www.azuremeetupmilano.it/eventi/5053/GitHub-Copilot-Dev-Days-%7C-Milan)
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>13/04/2026 - Global Azure Milano 2026 - Co-organizer](https://www.azuremeetupmilano.it/e/3814/Global-Azure-Milano-2026)
 
 #### March
 
