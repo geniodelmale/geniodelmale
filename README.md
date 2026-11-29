@@ -2,7 +2,7 @@
 
 Tech has been my passion since my first VIC-20 over 40 years ago. Today, **I help businesses create value** by combining technology and human connections.
 
-As a **Principal Consultant at SoftwareOne**, I help organizations turn technology into business value through strategy, innovation, and human connections.<br/>
+As a **Principal Consultant at SoftwareOne**, I help organizations turn technology into business value through strategy, innovation, and real applications, not just theory.<br/>
 Previously, as a **Microsoft Cloud Solutions Architect and Technical Evangelist**, I connected technology, people, and business outcomes at scale.
 
 Multiple "**Best Speaker**" awards from Italian and international conferences show that technology is most impactful when people understand and embrace it.
