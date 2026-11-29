@@ -120,17 +120,71 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 [<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>09/01/2026 - Bonanni a Tutti Torino - L'erba voglio non cresce nel portfolio](technicalsessions/2026/20260109.md)
 
-### 2025 - 3 sessions
+### 2025 - 19 sessions and 5 events
 
 #### December
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>03/12/2025 - WPC 2025 Milano - GitHub Copilot &amp; friends: from Vibe Coding to Agentic DevOps](technicalsessions/2025/20251203.md)
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>02/12/2025 - WPC 2025 Milano - Copilot Lab](technicalsessions/2025/20251202.md)
 
 [<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>01/12/2025 - Webinar Online - Prepare and Deliver an Outstanding Pitch!](technicalsessions/2025/20251201.md)
 
 #### November
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>28/11/2025 - .NET Conference 2025 Milano - GitHub Copilot: develop and migrate .NET applications with ease!](technicalsessions/2025/20251128.md)
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>28/11/2025 - .NET Conference 2025 Milano - Co-organizer](https://www.azuremeetupmilano.it/eventi/3752/-NET-Conference-Italia-2025)
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>26/11/2025 - Webinar SoftwareOne Online - Copilot, Copilot Studio or Copilot Studio “Lite”? Choosing the right tools and creating custom agents](technicalsessions/2025/20251126.md)
 
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>20/11/2025 - Cloud Day 2025 Milano - Microsoft Copilot in Azure: build, manage and monitor your Cloud Solutions!](technicalsessions/2025/20251120.md)
 
 #### October
 
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>11/10/2025 - Azure Day 2025 Torino - GitHub Copilot: not only vibe coding](technicalsessions/2025/20251011.md)
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>03/10/2025 - SharpDev Roma - GitHub Copilot and GitHub Advanced Security: how to amplify developers' capabilities!](technicalsessions/2025/20251003.md)
+
+#### September
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>19/09/2025 - VS Code Dev Days Milano - VS Code: The Open Source AI Code Editor - Essential Techniques for GitHub Copilot in VS Code](technicalsessions/2025/20250919.md)
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>19/09/2025 - VS Code Dev Days Milano - Co-organizer](https://www.azuremeetupmilano.it/eventi/3743/VS-Code-Dev-Days-Milano)
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>17/09/2025 - Webinar Online - Chat and interact with your data using Azure AI Foundry... and more!](technicalsessions/2025/20250917.md)
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>16/09/2025 - Webinar SoftwareOne Online - GitHub Copilot: from code assistant to AI-powered DevOps tool](technicalsessions/2025/20250916.md)
+
+#### June
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>20/06/2025 - Azure Day 2025 Roma - GitHub Copilot and Azure Copilot: All the latest updates](technicalsessions/2025/20250620.md)
+
+#### May
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>28/05/2025 - PyCon Italy Bologna - Corso Public Speaking](technicalsessions/2025/20250528.md)
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>27/05/2025 - Webinar SoftwareOne Online - Microsoft 365 Copilot and the Agents revolution](technicalsessions/2025/20250527.md)
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>15/05/2025 - Webinar SoftwareOne Online - GitHub Copilot 2025 updates](technicalsessions/2025/20250515.md)
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>12/05/2025 - Global Azure 2025 Milano - Develop better applications for Azure (and beyond) with GitHub Copilot](technicalsessions/2025/20250512.md)
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>12/05/2025 - Global Azure Milano 2025 - Co-organizer](https://www.azuremeetupmilano.it/eventi/3614/Global-Azure-2025)
+
+#### April
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>04/04/2025 - Webinar SoftwareOne Online - Microsoft Copilot Chat (Web) Deep Dive](technicalsessions/2025/20250404.md)
+
+#### March
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>31/03/2025 - Season of AI Meetup Milano - Create Intelligent Agents with Copilot Studio and Azure](technicalsessions/2025/20250331.md)
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>31/03/2025 - Season of AI Meetup Milano - Co-organizer](https://www.azuremeetupmilano.it/meetup/3641/Season-of-AI-Meetup)
+
+#### February
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>25/02/2025 - Webinar SoftwareOne Online - Transform Your Apps: Migrate to Microsoft Azure and Integrate Artificial Intelligence](technicalsessions/2025/20250225.md)
+
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>24/02/2025 - Carnival Meetup Milano - Co-organizer](https://www.azuremeetupmilano.it/meetup/3616/Carnival-Meetup)
 
