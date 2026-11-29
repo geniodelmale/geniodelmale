@@ -46,7 +46,7 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 ## 💬 Public Technical Sessions and Webinars
 
-### 2026 - 12 sessions
+### 2026 - 18 sessions
 
 #### November
 
@@ -56,17 +56,33 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>04/11/2026 - Webinar SoftwareOne Online - The New Microsoft Copilot Ecosystem: How Are AI Agents, Automation, and Copilot Studio Evolving?](technicalsessions/2026/20261104.md)
 
+#### October
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>16/10/2026 - GitHub Copilot DevDays Milano - GitHub Copilot: No Longer Just a Chat... CLI, Apps, Agentic Workflows, and More...](technicalsessions/2026/20261016.md)
+
 #### September
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>16/09/2026 - Webinar SoftwareOne Online - Copilot Cowork: How to get the most out of AI without wasting credits](technicalsessions/2026/20260916.md)
 
 #### May
 
+[<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>27/05/2026 - PyCon Italy Bologna - Public Speaking Workshop](technicalsessions/2026/20260527.md)
+
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>21/05/2026 - Webinar SoftwareOne Online - Copilot Cowork: your new collaborator in M365](technicalsessions/2026/20260521.md)
+
+[<img width="30" src="images/copilot.png" style="vertical-align:middle"/>15/05/2026 - AgentCon Rome - Creating agents for the Microsoft 365 world: from Agent Builder to Agent 365](technicalsessions/2026/20260515.md)
 
 [<img width="30" src="images/github.svg" style="vertical-align:middle"/>12/05/2026 - Webinar SoftwareOne Online - GitHub Copilot: What it is and all the latest news!](technicalsessions/2026/20260512.md)
 
+#### April
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>27/04/2026 - GitHub Copilot DevDays Milano - GitHub Copilot: where, how, when, how much!](technicalsessions/2026/20260427.md)
+
 #### March
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>31/03/2026 - Webinar Microsoft Online - Making AI a Developer Team Sport with GitHub Copilot](technicalsessions/2026/20260331.md)
+
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>25/03/2026 - Meetup AI Italy Milano - GitHub Copilot - From Vibe Coding to AI‑Assisted DevOps Seamlessly](technicalsessions/2026/20260325.md)
 
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>24/03/2026 - Webinar SoftwareOne Online - Copilot Chat: what is it and all the latest news!](technicalsessions/2026/20260324.md)
 
