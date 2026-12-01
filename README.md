@@ -188,3 +188,5 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 [<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>24/02/2025 - Carnival Meetup Milano - Co-organizer](https://www.azuremeetupmilano.it/meetup/3616/Carnival-Meetup)
 
+<sub><i>All product names, trademarks, and registered trademarks are the property of their respective owners. Any use of such marks is purely nominative and intended only to identify the corresponding products, technologies, or services.</i></sub>
+
