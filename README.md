@@ -42,8 +42,6 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 ## 📅 Upcoming Sessions and Events
 
-[<img width="30" src="images/github.svg" style="vertical-align:middle"/>04/12/2026 - .NET Conference 2026 Milano - Migrare le applicazioni da .NET Framework a .NET 11 con GitHub Copilot](https://dotnetconference.it/e/sessione/5968/Migrare-le-applicazioni-da-NET-Framework-a-NET-11-con-GitHub-Copilot)
-
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>18/02/2027 - Microsoft Frontier Tour Milano - Accelerate Your Transformation](https://frontiertour.microsoft.com/flow/microsoft/milan27/citylanding/page/cityhome)
 
 ## 💬 Public Technical Sessions, Webinars and Events
@@ -51,6 +49,8 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 ### 2026 - 20 sessions and 4 events
 
 #### December
+
+[<img width="25" src="images/technicalsessions.svg" style="vertical-align:middle"/>04/12/2026 - DotNet Conference 2026 Milano - Modernizing .NET Framework Applications to .NET 11 with GitHub Copilot](technicalsessions/2026/20261204.md)
 
 [<img width="30" src="images/technicalsessions.svg" style="vertical-align:middle"/>04/12/2026 - .NET Conference 2026 Milano - Co-organizer](https://www.azuremeetupmilano.it/e/5832/dotNET-Conference-2026)
 
