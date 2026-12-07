@@ -42,6 +42,8 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 ## 📅 Upcoming Sessions and Events
 
+[<img width="30" src="images/github.svg" style="vertical-align:middle"/>27/01/2027 - Power up your VMware hosting business into a hybrid Cloud Power House - Go sovereign and AI-ready with the Ignite 2026 news](https://msevents.microsoft.com/event?id=3062650277)
+
 [<img width="30" src="images/copilot.png" style="vertical-align:middle"/>18/02/2027 - Microsoft Frontier Tour Milano - Accelerate Your Transformation](https://frontiertour.microsoft.com/flow/microsoft/milan27/citylanding/page/cityhome)
 
 ## 💬 Public Technical Sessions, Webinars and Events
