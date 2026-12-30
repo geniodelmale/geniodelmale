@@ -50,6 +50,8 @@ I created some Canvases for GitHub Copilot and submitted them to Awesome GitHub 
 
 ## 💬 Public Technical Sessions, Webinars and Events
 
+### 2027 - Happy New Year 🎉🥳🎉
+
 ### 2026 - 21 sessions and 4 events
 
 #### December
